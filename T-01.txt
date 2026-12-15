@@ -1,0 +1,5 @@
+CU-US-01 Register a new account (1d)
+
+As a Customer, I want to register a new account, so that I can access the motorcycle rental service.
+
+Acceptance criteria: The registration form accepts valid information, prevents duplicate email registration, and creates a customer account.
