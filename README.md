@@ -1,3 +1,3 @@
-project name : Vichel rental management system 
+project name : Motorcycle Rental & delivery management system 
 Group no : 5
 Section: K
