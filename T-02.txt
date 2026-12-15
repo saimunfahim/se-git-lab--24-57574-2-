@@ -1,0 +1,5 @@
+CU-US-02 Log in to my account
+
+As a Customer, I want to log in to my account, so that I can access my personal dashboard and rental information.
+
+Acceptance criteria: Valid credentials open the Customer dashboard. Invalid credentials display an error message.
